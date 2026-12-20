@@ -2,60 +2,163 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jimmy Huynh | Business Intelligence Portfolio</title>
-  <link rel="stylesheet" href = "style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Karla&family=Rubik&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jimmy Huynh | Business Intelligence Engineer | Data & Insights Expert</title>
+  <meta name="description" content="Explore Jimmy Huynh's portfolio showcasing business intelligence, data analytics, automation, and technology solutions.">
+  <link rel="stylesheet" href = "css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
 </head>
 <body>
-<header> <div class="container"> 
-    <h1>JIMMY HUYNH</h1> 
-    <a href="mailto:huynhjimmy@yahoo.com">huynhjimmy@yahoo.com</a> | 
-    <a href="https://www.linkedin.com/in/jimmy-huynh-6a4100211/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    <p>Business Intelligence Engineer | Data & Insights Expert</p>
-  
+<header class="site-header">
+    <span>My Portfolio</span>
+
+    <nav aria-label="Main menu">
+        <ul class="menu">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li>
+                <button class="btn-contact" id="open-contact">
+                    Contact Me
+                </button>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main>
+<section class="hero">
+    <div class="container">
+        <h1>Turning Complexity into Clarity</h1>
+
+        <p>Hello! I'm Jimmy. I make data useful by combining deep 
+        technical skills with strong business acumen. 
+        I bridge the gap between data and decision-making to 
+        deliver solutions that drive real impact.
+        I enjoy understanding both technical and business 
+        processes and really dive deep into understanding the 
+        "why" and the "how", which helps me navigate ambiguity, 
+        collaborate more effectively, and better serve my 
+        stakeholders.</p>
+
+        <div class="hero-actions">
+            <a href="about.html" class="btn-primary">About Me</a>
+        </div>
     </div>
-  </header>
-  <main>
-    <section>
-      <h2>About Me</h2>
-      <p>Hello! I'm Jimmy.  I make data useful by combining deep technical skills with strong business acumen.  
-        I bridge the gap between data and decision-making to deliver solutions that drive real impact.</p><br>
-      <p>I enjoy understanding both technical and business processes and really dive deep into understanding the "why" and the "how", which helps me navigate ambiguity, collaborate more effectively, and better serve my stakeholders. </p>
-    </section>
-    <section>
-      <h2>Completed Projects</h2>
-        <h3><a href="https://app.powerbi.com/view?r=eyJrIjoiYjhlN2E1NmItNTYwMy00YzlmLWI1ZTUtN2YxM2FlYWFhYjZhIiwidCI6ImJjNjkxY2QxLTU3Y2EtNDliOS1iOWY4LWQ4YWQ5OGU2ZjYwNCIsImMiOjZ9" target="_blank"
-          rel="noopener noreferrer">Studio Performance & Profitability Dashboard</a></h3>
-          <p class="subtext">Interactive Power BI Dashboard that analyzes movie and studio performances</p>
-          <p class="subtext2">Description:</p>
-          <p class="subtext2">I love movies and I always look up revenues for films I enjoyed watching (I guess as a way to validate if others enjoyed it as much as I did!) so I thought this was the perfect project to work on.
-          I used Python to call a public API and saved the data to a JSONL file.  After I analyzed the data and determined the data model and tables I needed, 
-          I processed and cleaned the data into csv files I used for Power BI.  Then I researched and determined metrics and KPIs to build using DAX and came up with a layout that would give insight to movie revenues.
-            </p>
-          <ul>
-            <li>Tools: Power BI, Python</li>
-            <li>Skills: ETL with Python, Data Modeling, KPI designs, custom DAX measures, and visual storytelling</li>
-            <li>Industry: Film</li>
-          </ul>   
-          <p class="caption">Overview page</p>
-          <div class="image-row">
-          <img src="images/db_updated.png" alt="Main Dashboard" class="screenshot">
-          </div>
-    </section>
-    <section>
-      <h2>Current Projects</h2>
-      <ul>
-        <li>I'm currently learning HTML, CSS, and JavaScript, which I used to build this website. 
-          Please feel free to check back to see updates I made on this website or visit my <a href="https://github.com/huynhjimmy/huynhjimmy.github.io" target="_blank" rel="noopener noreferrer">GitHub Page</a>.</li>
-        <li>Next: Spotify Listening Dashboard</li>
-      </ul>
-      </section>
-  </main>
+
+    <img src="images/self.png" alt="Portrait of Jimmy Huynh">
+</section>
+
+<section id="featured-projects">
+    <h2>Featured Projects</h2>
+
+    <ul class="project-list">
+        <li>
+            <div class="project-heading">
+                <h3>Studio Performance & Profitability Dashboard</h3>
+                <a href="projects.html#studio-performance" class="btn-small">
+                    View Project
+                </a>
+            </div>
+
+            <p>An interactive Power BI dashboard exploring film
+            profitability, box office revenue, and studio performance.</p>
+        </li>
+
+        <li>
+            <div class="project-heading">
+                <h3>Personal Portfolio Website</h3>
+                <a href="projects.html#personal-portfolio" class="btn-small">
+                    View Project
+                </a>
+            </div>
+
+            <p>A responsive and accessible portfolio website built
+            using HTML, CSS, and JavaScript.</p>
+        </li>
+
+        <li>
+            <div class="project-heading">
+                <h3>Spotify Listening Dashboard</h3>
+                <a href="projects.html#spotify-dashboard" class="btn-small">
+                    View Project
+                </a>
+            </div>
+
+            <p>An upcoming personal analytics project exploring
+            music listening habits, favorite artists, and listening trends.</p>
+        </li>
+    </ul>
+</section>
+
+</main>
+<dialog id="contact-modal" class="contact-modal" aria-labelledby="contact-title">
+
+    <div class="modal-header">
+        <h2 id="contact-title">Contact Me</h2>
+        <button type="button" id="close-contact"
+                class="close-modal" aria-label="Close contact form">
+            &times;
+        </button>
+    </div>
+
+    <p>Have a question, opportunity, or project in mind?
+       I'd love to hear from you!</p>
+
+    <p class="form-message" id="form-message" role="status"></p>
+
+    <form id="contact-form" action="#" method="get">
+        <fieldset>
+            <legend>Your Information</legend>
+
+            <div class="field">
+                <label for="contact-name">Name (required)</label>
+                <input type="text" id="contact-name"
+                       name="name" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+                <label for="contact-email">Email (required)</label>
+                <input type="email" id="contact-email"
+                       name="email" autocomplete="email" required>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Your Inquiry</legend>
+
+            <div class="field">
+                <label for="contact-subject">Reason for contacting me</label>
+                <select id="contact-subject" name="subject" required>
+                    <option value="">Select a reason</option>
+                    <option value="career">Career Opportunity</option>
+                    <option value="collaboration">Project Collaboration</option>
+                    <option value="networking">Professional Networking</option>
+                    <option value="feedback">Portfolio Feedback</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="contact-message">Message (required)</label>
+                <textarea id="contact-message" name="message"
+                          rows="5" required></textarea>
+            </div>
+        </fieldset>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-primary">Send Message</button>
+            <button type="reset" class="btn-reset">Reset</button>
+        </div>
+    </form>
+</dialog>
 <div class="container">
-  <footer>
-    &copy; 2025 Jimmy Huynh | All Rights Reserved
+  <footer class="site-footer">
+    &copy; 2026 Jimmy Huynh | Created by Jimmy Huynh
   </footer>
 </div>
+<script src="js/script.js"></script>
 </body>
 </html>

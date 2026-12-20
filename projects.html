@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Jimmy Huynh</title>
+  <meta name="description" content="Explore my projects in business intelligence, data analytics, application development, workflow automation, and artificial intelligence.">
+  <link rel="stylesheet" href = "css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+  <span>My Portfolio</span>
+
+    <nav aria-label="Main menu">
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li>
+                <button class="btn-contact" id="open-contact">
+                    Contact Me
+                </button>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="projects-page">
+    <h1>My Projects</h1>
+
+    <p class="page-intro">
+        A collection of personal projects that showcase my technical
+        skills, curiosity, and approach to solving problems through
+        data and technology.
+    </p>
+
+    <section class="completed-projects">
+        <h2>Completed Projects</h2>
+
+        <article class="project">
+            <h3>Studio Performance & Profitability Dashboard</h3>
+
+            <p class="project-subtitle">
+                An interactive Power BI dashboard exploring film
+                profitability and studio performance.
+            </p>
+
+            <div class="project-tags">
+                <span>Power BI</span>
+                <span>Python</span>
+                <span>DAX</span>
+                <span>Film Industry</span>
+            </div>
+
+            <h4>Project Background</h4>
+
+            <p>I love movies and often find myself looking up box
+            office revenues for films I've enjoyed watching. Perhaps
+            it's my way of validating whether others enjoyed them
+            as much as I did! This curiosity inspired me to combine
+            my personal interests with my technical skills.</p>
+
+            <button type="button"
+                    id="toggle-details"
+                    class="btn-small"
+                    aria-expanded="false"
+                    aria-controls="technical-details">
+                Show Technical Details
+            </button>
+
+            <div id="technical-details" hidden>
+
+                <h4>Technical Approach</h4>
+
+                <p>I used Python to extract data from a public API and
+                store it in JSONL format. After exploring the data and
+                designing the data model, I transformed and cleaned
+                the data into CSV files for consumption in Power BI.</p>
+
+                <p>I then researched relevant industry metrics, developed
+                custom DAX measures, and designed an interactive dashboard
+                to provide insights into film revenue, profitability,
+                and studio performance.</p>
+
+            <h4>Skills Demonstrated</h4>
+
+            <div class="table-container" tabindex="0" role="region"
+                aria-label="Project skills table">
+
+                <table class="skills-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Skill</th>
+                            <th scope="col">Tools / Technologies</th>
+                            <th scope="col">Project Application</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">Data Extraction</th>
+                            <td>Python, API, JSONL</td>
+                            <td>Retrieved and stored raw movie data from a public API.</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">ETL</th>
+                            <td>Python, CSV</td>
+                            <td>Cleaned and transformed raw data into structured CSV files for analysis.</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Data Modeling</th>
+                            <td>Power BI</td>
+                            <td>Designed tables and established relationships to support analytical reporting.</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">KPI Development</th>
+                            <td>DAX</td>
+                            <td>Developed custom measures to analyze film revenue, profitability, and studio performance.</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Data Visualization</th>
+                            <td>Power BI</td>
+                            <td>Designed interactive dashboards to communicate meaningful business insights.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            </div>
+
+            <figure class="project-preview">
+                <img src="images/db_updated.png"
+                     alt="Overview of the Studio Performance and Profitability Power BI dashboard"
+                     class="screenshot">
+                <figcaption>Studio Performance & Profitability Dashboard — Overview</figcaption>
+            </figure>
+
+            <div class="project-actions">
+                <a href="https://app.powerbi.com/view?r=eyJrIjoiYjhlN2E1NmItNTYwMy00YzlmLWI1ZTUtN2YxM2FlYWFhYjZhIiwidCI6ImJjNjkxY2QxLTU3Y2EtNDliOS1iOWY4LWQ4YWQ5OGU2ZjYwNCIsImMiOjZ9"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-primary">Explore Interactive Dashboard</a>
+            </div>
+        </article>
+    </section>
+
+    <section class="current-projects">
+        <h2>In Progress</h2>
+
+        <article class="project" id="personal-portfolio">
+            <h3>Personal Portfolio Website</h3>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <p>This website is part of my journey into web
+            development. I'm expanding my technical capabilities
+            by learning HTML, CSS, and JavaScript and applying
+            those skills to build a responsive and accessible
+            professional portfolio from scratch.</p>
+
+            <p>The website will continue to evolve as I learn
+            new concepts and implement additional functionality.</p>
+
+            <a href="https://github.com/huynhjimmy/huynhjimmy.github.io"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn-primary">View GitHub Repository</a>
+        </article>
+    </section>
+
+    <section class="upcoming-projects">
+        <h2>Upcoming Projects</h2>
+
+        <article class="project" id="spotify-dashboard">
+            <h3>Spotify Listening Dashboard</h3>
+
+            <p>A planned personal analytics project exploring
+            music listening habits, favorite artists, genres,
+            and listening trends over time.</p>
+        </article>
+    </section>
+</main>
+<dialog id="contact-modal" class="contact-modal" aria-labelledby="contact-title">
+
+    <div class="modal-header">
+        <h2 id="contact-title">Contact Me</h2>
+        <button type="button" id="close-contact"
+                class="close-modal" aria-label="Close contact form">
+            &times;
+        </button>
+    </div>
+
+    <p>Have a question, opportunity, or project in mind?
+       I'd love to hear from you!</p>
+    
+    <p class="form-message" id="form-message" role="status"></p>
+
+    <form id="contact-form" action="#" method="get">
+        <fieldset>
+            <legend>Your Information</legend>
+
+            <div class="field">
+                <label for="contact-name">Name (required)</label>
+                <input type="text" id="contact-name"
+                       name="name" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+                <label for="contact-email">Email (required)</label>
+                <input type="email" id="contact-email"
+                       name="email" autocomplete="email" required>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Your Inquiry</legend>
+
+            <div class="field">
+                <label for="contact-subject">Reason for contacting me</label>
+                <select id="contact-subject" name="subject" required>
+                    <option value="">Select a reason</option>
+                    <option value="career">Career Opportunity</option>
+                    <option value="collaboration">Project Collaboration</option>
+                    <option value="networking">Professional Networking</option>
+                    <option value="feedback">Portfolio Feedback</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="contact-message">Message (required)</label>
+                <textarea id="contact-message" name="message"
+                          rows="5" required></textarea>
+            </div>
+        </fieldset>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-primary">Send Message</button>
+            <button type="reset" class="btn-reset">Reset</button>
+        </div>
+    </form>
+</dialog>
+<div class="container">
+  <footer class="site-footer">
+    &copy; 2026 Jimmy Huynh | Created by Jimmy Huynh
+  </footer>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Jimmy Huynh</title>
+  <meta name="description" content="Learn about Jimmy Huynh's professional background, technical skills, career experience, and interests.">
+  <link rel="stylesheet" href = "css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header class="site-header">
+  <span>My Portfolio</span>
+
+    <nav aria-label="Main menu">
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About Me</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li>
+                <button class="btn-contact" id="open-contact">
+                    Contact Me
+                </button>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section class="about-intro">
+        <h1>About Me</h1>
+
+        <p>I'm a business intelligence and technology professional
+        with over 10 years of experience developing solutions that
+        connect business needs with technical capabilities.</p>
+
+        <p>Throughout my career, I've worked across data analytics,
+        business intelligence, process automation, and application
+        development. My experience has allowed me to develop a strong
+        understanding of how data, people, processes, and technology
+        work together to support business objectives.</p>
+    </section>
+
+    <section class="about-approach">
+        <h2>My Approach</h2>
+
+        <p>I believe that effective solutions begin with understanding
+        the problem, not simply identifying the technology that can
+        solve it.</p>
+
+        <p>I take the time to understand business processes, challenge
+        assumptions, and identify opportunities for improvement.
+        By combining technical expertise with business acumen,
+        I aim to build solutions that are practical, scalable,
+        and meaningful to the people who use them.</p>
+    </section>
+
+    <section class="about-skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill-group">
+                <h3>Business Intelligence</h3>
+                <ul>
+                    <li>Power BI</li>
+                    <li>Tableau</li>
+                    <li>Cognos</li>
+                    <li>SSRS</li>
+                </ul>
+            </div>
+
+            <div class="skill-group">
+                <h3>Data & Analytics</h3>
+                <ul>
+                    <li>SQL</li>
+                    <li>Snowflake</li>
+                    <li>Data Modeling</li>
+                    <li>Data Warehousing</li>
+                </ul>
+            </div>
+
+            <div class="skill-group">
+                <h3>Automation & Development</h3>
+                <ul>
+                    <li>Power Apps</li>
+                    <li>Power Automate</li>
+                    <li>Python</li>
+                    <li>HTML, CSS & JavaScript</li>
+                </ul>
+            </div>
+
+            <div class="skill-group">
+                <h3>Emerging Technologies</h3>
+                <ul>
+                    <li>Generative AI</li>
+                    <li>Large Language Models</li>
+                    <li>AI Knowledge Assistants</li>
+                    <li>AI-enabled Workflows</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+              
+
+    <section class="about-personal">
+        <h2>Beyond Work</h2>
+
+        <p>Outside of work, I enjoy traveling, fitness, exploring
+        new technologies, and spending time with my dog, Luna.</p>
+
+        <figure>
+            <img src="images/luna.jpg" alt="Luna, my Cavapoo, relaxing in her dog bed">
+            <figcaption>Meet Luna, my Cavapoo!</figcaption>
+        </figure>
+
+        <p>I'm naturally curious and enjoy continuously learning
+        and challenging myself in both my personal and
+        professional life.</p>
+    </section>
+
+    <section class="about-actions">
+        <h2>Explore My Work</h2>
+
+        <p>Take a look at how I've applied my experience and
+        technical skills to solve real-world business problems.</p>
+
+        <a href="projects.html" class="btn-primary">View My Projects</a>
+    </section>
+</main>
+<dialog id="contact-modal" class="contact-modal" aria-labelledby="contact-title">
+
+    <div class="modal-header">
+        <h2 id="contact-title">Contact Me</h2>
+        <button type="button" id="close-contact"
+                class="close-modal" aria-label="Close contact form">
+            &times;
+        </button>
+    </div>
+
+    <p>Have a question, opportunity, or project in mind?
+       I'd love to hear from you!</p>
+    
+    <p class="form-message" id="form-message" role="status"></p>
+
+    <form id="contact-form" action="#" method="get">
+        <fieldset>
+            <legend>Your Information</legend>
+
+            <div class="field">
+                <label for="contact-name">Name (required)</label>
+                <input type="text" id="contact-name"
+                       name="name" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+                <label for="contact-email">Email (required)</label>
+                <input type="email" id="contact-email"
+                       name="email" autocomplete="email" required>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Your Inquiry</legend>
+
+            <div class="field">
+                <label for="contact-subject">Reason for contacting me</label>
+                <select id="contact-subject" name="subject" required>
+                    <option value="">Select a reason</option>
+                    <option value="career">Career Opportunity</option>
+                    <option value="collaboration">Project Collaboration</option>
+                    <option value="networking">Professional Networking</option>
+                    <option value="feedback">Portfolio Feedback</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="contact-message">Message (required)</label>
+                <textarea id="contact-message" name="message"
+                          rows="5" required></textarea>
+            </div>
+        </fieldset>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-primary">Send Message</button>
+            <button type="reset" class="btn-reset">Reset</button>
+        </div>
+    </form>
+</dialog>
+<div class="container">
+  <footer class="site-footer">
+    &copy; 2026 Jimmy Huynh | Created by Jimmy Huynh
+  </footer>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
